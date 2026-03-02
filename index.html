@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brenden Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="70" tabindex="0">
+
+<!-- Header -->
+<header class="bg-gradient text-white py-4 fixed-top shadow">
+  <div class="container text-center">
+    <h1 class="display-5 fw-bold">Brenden's Portfolio</h1>
+    <p class="lead">Computer Science | Cybersecurity | Web Development</p>
+  </div>
+</header>
+
+<!-- Navbar -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top mt-5">
+  <div class="container">
+    <a class="navbar-brand" href="#">Portfolio</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navContent">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#summary">Summary</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <!-- Step 2: id added for event listener -->
+      <a id="resume-btn" href="Brenden_Resume.pdf" download class="btn btn-primary ms-3">Download Resume</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<main class="container mt-5 pt-5">
+
+  <!-- Step 4: Greeting Section -->
+  <section id="greeting" class="my-4 text-center">
+    <div class="alert alert-primary py-3" role="alert">
+      <span id="greeting-text" class="fs-5 fw-semibold"></span>
+    </div>
+  </section>
+
+  <!-- Summary -->
+  <section id="summary" class="my-5">
+    <h2 class="text-center mb-3">Summary</h2>
+    <p class="text-center">
+      I am a motivated student interested in cybersecurity, software development,
+                and building secure and efficient systems. I have loved computers my whole life 
+                and I always tried to take apart old things just to see how they work. One fun fact about me is that 
+                I run the social media for the Cybersecurity club The CyberJacks.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="my-5">
+    <h2 class="text-center mb-4">Education</h2>
+
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered text-center">
+        <thead class="table-dark">
+          <tr>
+            <th>Institution / Company</th>
+            <th>Role / Degree</th>
+            <th>Duration</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Arizona State University</td>
+            <td>Summer Research Internship</td>
+            <td>05/2024 - 08/2024</td>
+          </tr>
+          <tr>
+            <td>Northern Arizona University</td>
+            <td>Cybersecurity Student</td>
+            <td>09/2025 - Present</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="my-5">
+    <h2 class="text-center mb-4">Skills</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow-sm text-center p-3">
+          <div class="card-body">
+            <h5 class="card-title">HTML & CSS</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm text-center p-3">
+          <div class="card-body">
+            <h5 class="card-title">JavaScript</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm text-center p-3">
+          <div class="card-body">
+            <h5 class="card-title">Cybersecurity</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="my-5">
+    <h2 class="text-center mb-4">Projects</h2>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card shadow-lg">
+          <div class="card-body text-center">
+            <h5 class="card-title">Portfolio Website</h5>
+            <p class="card-text">Personal website built using HTML, CSS and bootstrap.</p>
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#projectModal">
+              Learn More
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card shadow-lg">
+          <div class="card-body text-center">
+            <h5 class="card-title">Code Deobfuscation</h5>
+            <p class="card-text">Cybersecurity-related project from my summer internship.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 5: New ongoing project with deadline countdown -->
+      <div class="col-md-6">
+        <div class="card shadow-lg border-warning">
+          <div class="card-body text-center">
+            <span class="badge bg-warning text-dark mb-2">Ongoing</span>
+            <h5 class="card-title">Network Vulnerability Scanner</h5>
+            <p class="card-text">
+              A Python-based tool that scans a local network for open ports and 
+              flags common vulnerabilities using NMAP integration.
+            </p>
+            <p class="card-text text-muted small">
+              📅 Deadline: August 15, 2026
+            </p>
+            <p class="card-text">
+              <span class="badge bg-primary fs-6" id="deadline-display">Calculating...</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="my-5 text-center">
+    <h2>Contact</h2>
+    <a href="mailto:bmc554@nau.edu">bmc554@nau.edu</a>
+    <a href="https://github.com/LuckyDucky1099" target="_blank" class="btn btn-dark m-2">GitHub</a>
+    <a href="https://www.linkedin.com/in/brenden-cabrera/" target="_blank" class="btn btn-primary m-2">LinkedIn</a>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-gradient text-white text-center py-3">
+  <div class="container">
+    <p class="mb-0">© 2026 Brenden</p>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal fade" id="projectModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Portfolio Website</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        This project demonstrates Bootstrap layout, responsiveness,
+        UI design principles, and modern styling techniques.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Step 1: Link app.js -->
+<script src="app.js"></script>
+
+</body>
+</html>
